@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Much Ado About Nothing — Reported Speech Practice (B2)</title>
+<style>
+:root{ --ink:#bbb; --muted:#999; --accent:#72aeff; --bg:#1a1a1a; --card:#222; }
+*{ box-sizing:border-box }
+body{ margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.3 }
+header, footer{ text-align:center; padding:0.8rem }
+header h1{ margin:.2rem 0 .4rem; font-size:clamp(1.4rem,2.8vw,2rem) }
+header p{ margin:0; color:var(--muted); font-size:0.95rem }
+.wrap{ max-width:1000px; margin:0 auto; padding:0.8rem }
+
+.card{ background:var(--card); border:1px solid #333; border-radius:14px; box-shadow:0 1px 3px rgba(0,0,0,.15); margin:0.8rem 0; overflow:hidden; display:grid; grid-template-columns:1fr; align-items:start }
+@media(min-width:720px){ .card{ grid-template-columns:0.3fr 0.7fr } }
+.card .media{ width:100%; height:auto; display:block; object-fit:contain; background:#333 }
+.card .pad{ padding:0.8rem 1rem; min-width:0 }
+.pad p{ overflow-wrap:anywhere; }
+
+header.wrap img{ width:100%; max-width:300px; height:auto; border-radius:12px; object-fit:contain; background:#333 }
+
+h2{ margin:.2rem 0 .5rem; font-size:clamp(1.2rem,2.5vw,1.6rem); color:var(--accent) }
+.pad p { margin:0 0 .6rem; font-size:0.95rem }
+.context{ font-style:italic; color:#b9c1cc; background:#232323; border-left:3px solid #3a3a3a; padding:.45rem .6rem; border-radius:8px; margin:.5rem 0 .35rem; }
+
+input.gap{
+  display:inline-block;
+  min-width:24ch;
+  width:auto;
+  max-width:100%;
+  border:none;
+  border-bottom:2px solid #777;
+  padding:.1rem .2rem;
+  margin:0 .1rem;
+  font:inherit;
+  background:#333;
+  transition:border-color .3s;
+  color:inherit;
+  box-sizing:border-box;
+}
+.controls{ display:flex; gap:.4rem; flex-wrap:wrap; margin-top:.5rem }
+button{ cursor:pointer; background:var(--accent); color:#fff; border:0; border-radius:6px; padding:.4rem .7rem; font-weight:600; font-size:0.9rem }
+button.alt{ background:#6c757d }
+button.submit-btn{ background:#28a745; }
+.show-answers-btn { display:none; }
+
+footer{ font-weight:600; font-size:.9rem; color:#888; border-top:1px solid #333; margin-top:1.5rem; padding:0.8rem }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <img alt="Cover" src="0.jpg"/>
+  <h2>Much Ado About Nothing — Reported Speech Practice</h2>
+  <p><i>Based on William Shakespeare (adapted by Panagiotis Domvros, English &amp; Drama Teacher)</i></p>
+</header>
+
+<main class="wrap">
+<section class="card">
+<img alt="Illustration 1" class="media" src="1.jpg"/>
+<div class="pad">
+<div class="context">The messenger said,</div>
+<p><b>1)</b> "Don Pedro of Aragon is coming here with his men."<br/>→ <input class="gap" placeholder="reported speech" data-answer="The messenger said that Don Pedro of Aragon was coming there with his men."/></p>
+<div class="context">Beatrice, Leonato’s quick-witted niece, was curious about one particular man.</div>
+<p><b>2)</b> "Has Signor Benedick returned from the war?"<br/>→ <input class="gap" placeholder="reported speech" data-answer="Beatrice asked if Signor Benedick had returned from the war."/></p>
+<div class="context">When the messenger confirmed, she smiled slightly.</div>
+<p><b>3)</b> "He is no friend of mine."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Beatrice added that he was no friend of hers."/></p>
+<div class="context">Soon, Don Pedro, Benedick, and Claudio arrived at Leonato’s home.</div>
+<p><b>4)</b> "My house is yours, my friends."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Leonato welcomed them warmly and said that his house was theirs."/></p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 2" class="media" src="2.jpg"/>
+<div class="pad">
+<div class="context">Claudio quickly noticed Hero, Leonato’s daughter, and spoke to Benedick.</div>
+<p><b>5)</b> "She is the most beautiful woman I have ever seen."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Claudio whispered to Benedick that she was the most beautiful woman he had ever seen."/></p>
+<div class="context">Benedick replied with a laugh.</div>
+<p><b>6)</b> "I could never be so foolish as to fall in love."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Benedick said that he could never be so foolish as to fall in love."/></p>
+<div class="context">Claudio later spoke privately to Don Pedro.</div>
+<p><b>7)</b> "I wish to marry Hero."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Claudio told Don Pedro that he wished to marry Hero."/></p>
+<div class="context">Don Pedro offered to help.</div>
+<p><b>8)</b> "Leave it to me; I will speak to her on your behalf."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Don Pedro told Claudio to leave it to him and said that he would speak to her on his behalf."/></p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 3" class="media" src="3.jpg"/>
+<div class="pad">
+<div class="context">Meanwhile, Beatrice and Benedick exchanged their usual teasing remarks.</div>
+<p><b>9)</b> "I would rather hear my dog bark at a crow than a man swear he loves me."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Beatrice declared that she would rather hear her dog bark at a crow than a man swear he loved her."/></p>
+<div class="context">Benedick answered,</div>
+<p><b>10)</b> "I would rather have a hundred headaches than be in love with you."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Benedick answered that he would rather have a hundred headaches than be in love with her."/></p>
+<div class="context">Later, Don Pedro, Leonato, and Claudio decided to trick Benedick into believing Beatrice loved him. While Benedick hid in the garden, they spoke loudly.</div>
+<p><b>11)</b> "Beatrice is in love with Benedick."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Don Pedro said that Beatrice was in love with Benedick."/></p>
+<div class="context">Leonato added,</div>
+<p><b>12)</b> "She said she would rather die than tell him."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Leonato added that she had said she would rather die than tell him."/></p>
+<div class="context">Claudio joined in,</div>
+<p><b>13)</b> "She spends her nights thinking of him."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Claudio added that she spent her nights thinking of him."/></p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 4" class="media" src="4.jpg"/>
+<div class="pad">
+<div class="context">Benedick, listening carefully, began to change his mind.</div>
+<p><b>14)</b> "If she loves me, I must return her love."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Benedick muttered to himself that if she loved him, he had to return her love."/></p>
+<div class="context">Meanwhile, Hero and her maid Ursula planned a similar trick for Beatrice. As Beatrice hid nearby, they began their conversation.</div>
+<p><b>15)</b> "Benedick is hopelessly in love with you."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Hero told Ursula that Benedick was hopelessly in love with her."/></p>
+<div class="context">Ursula added,</div>
+<p><b>16)</b> "He told everyone he cannot live without you."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Ursula added that he had told everyone he could not live without her."/></p>
+<div class="context">Trouble was brewing. Don John, Don Pedro’s illegitimate brother, wanted to ruin Hero’s happiness.</div>
+<p><b>17)</b> "She is unfaithful to you."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Don John told Claudio that she was unfaithful to him."/></p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 5" class="media" src="5.jpg"/>
+<div class="pad">
+<div class="context">Borachio, Don John’s accomplice, promised,</div>
+<p><b>18)</b> "Tonight you will see her at her window with another man."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Borachio promised that that night he would see her at her window with another man."/></p>
+<div class="context">Claudio was shocked and determined to act.</div>
+<p><b>19)</b> "If this is true, I will shame her at the wedding."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Claudio warned that if it was true, he would shame her at the wedding."/></p>
+<div class="context">The next day, during the wedding ceremony, Claudio made a dramatic announcement.</div>
+<p><b>20)</b> "I cannot marry this woman!"<br/>→ <input class="gap" placeholder="reported speech" data-answer="Claudio shouted that he could not marry that woman."/></p>
+<div class="context">Hero fainted, and Leonato defended her.</div>
+<p><b>21)</b> "She has been falsely accused!"<br/>→ <input class="gap" placeholder="reported speech" data-answer="Leonato cried that she had been falsely accused."/></p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 6" class="media" src="6.jpg"/>
+<div class="pad">
+<div class="context">The Friar offered a plan.</div>
+<p><b>22)</b> "We will pretend she is dead until the truth is known."<br/>→ <input class="gap" placeholder="reported speech" data-answer="The Friar advised that they would pretend she was dead until the truth was known."/></p>
+<div class="context">Later, Beatrice and Benedick finally admitted their feelings, but Beatrice had a request.</div>
+<p><b>23)</b> "If you love me, kill Claudio."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Beatrice told Benedick that if he loved her, he should kill Claudio."/></p>
+<div class="context">Benedick replied,</div>
+<p><b>24)</b> "I will challenge him to a duel."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Benedick replied that he would challenge him to a duel."/></p>
+<div class="context">That night, the watchmen overheard Borachio boasting about the plot.</div>
+<p><b>25)</b> "Don John paid me to ruin Hero."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Borachio said that Don John had paid him to ruin Hero."/></p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 7" class="media" src="7.jpg"/>
+<div class="pad">
+<div class="context">When Claudio learned the truth, he felt deep regret.</div>
+<p><b>26)</b> "I have wronged Hero and will do anything to make amends."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Claudio confessed that he had wronged Hero and would do anything to make amends."/></p>
+<div class="context">Leonato gave him instructions for making up for his mistake.</div>
+<p><b>27)</b> "You must marry my brother’s daughter, who looks just like Hero."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Leonato told Claudio that he had to marry his brother’s daughter, who looked just like Hero."/></p>
+<div class="context">Claudio agreed,</div>
+<p><b>28)</b> "I will obey you."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Claudio agreed that he would obey him."/></p>
+<div class="context">At the second wedding, Claudio was in for a surprise.</div>
+<p><b>29)</b> "It is Hero!"<br/>→ <input class="gap" placeholder="reported speech" data-answer="Claudio exclaimed that it was Hero."/></p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 8" class="media" src="8.jpg"/>
+<div class="pad">
+<div class="context">Hero forgave him.</div>
+<p><b>30)</b> "Yes, and I forgive you."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Hero said gently that she forgave him."/></p>
+<div class="context">Finally, Benedick made a proposal.</div>
+<p><b>31)</b> "Let us stop fighting and be married."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Benedick suggested that they stop fighting and be married."/></p>
+<div class="context">Beatrice answered,</div>
+<p><b>32)</b> "I will, on one condition: that you love me forever."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Beatrice answered that she would on one condition: that he loved her forever."/></p>
+<div class="context">Benedick promised,</div>
+<p><b>33)</b> "With all my heart."<br/>→ <input class="gap" placeholder="reported speech" data-answer="Benedick promised that he would, with all his heart."/></p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+</main>
+
+<footer>
+    ✨✍️  Panagiotis Domvros, English &amp; Drama Teacher ✍️✨
+</footer>
+
+<script>
+function normalize(s){
+  return (s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+}
+
+function cardFor(btn){
+  return btn.closest('.card');
+}
+
+function controlsFor(btn){
+  return btn.closest('.controls');
+}
+
+function checkAnswers(btn) {
+  const card = cardFor(btn);
+  const inputs = card.querySelectorAll('input.gap');
+  let hasMistake = false;
+  inputs.forEach(inp => {
+    const userAnswer = normalize(inp.value);
+    const correctAnswer = normalize(inp.dataset.answer);
+    const isCorrect = userAnswer === correctAnswer;
+    inp.style.borderColor = isCorrect ? 'green' : '#777';
+    if (!isCorrect) hasMistake = true;
+  });
+  const ctrl = controlsFor(btn);
+  const showBtn = ctrl.querySelector('.show-answers-btn');
+  if (showBtn) showBtn.style.display = hasMistake ? 'inline-block' : 'none';
+}
+
+function reveal(btn){
+  const card = cardFor(btn);
+  card.querySelectorAll('input.gap').forEach(inp => {
+    inp.value = inp.dataset.answer || '';
+    // keep natural width; no manual expansion
+    inp.style.borderColor = '#777';
+  });
+  const ctrl = controlsFor(btn);
+  const showBtn = ctrl.querySelector('.show-answers-btn');
+  if (showBtn) showBtn.style.display = 'none';
+}
+
+function clearAns(btn){
+  const card = cardFor(btn);
+  card.querySelectorAll('input.gap').forEach(inp => {
+    inp.value = '';
+    inp.style.width = '';
+    inp.style.borderColor = '#777';
+  });
+  const ctrl = controlsFor(btn);
+  const showBtn = ctrl.querySelector('.show-answers-btn');
+  if (showBtn) showBtn.style.display = 'none';
+}
+
+// UX: auto-resize inputs and allow Enter to trigger local Submit
+document.addEventListener('input', (e) => {
+  if (e.target.classList.contains('gap')) {
+    const inp = e.target;
+    // keep natural width; no manual expansion
+  }
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' && e.target.classList.contains('gap')) {
+    e.preventDefault();
+    const card = e.target.closest('.card');
+    const btn = card.querySelector('button.submit-btn');
+    if (btn) checkAnswers(btn);
+  }
+});
+</script>
+</body>
+</html>
